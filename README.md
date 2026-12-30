@@ -7,6 +7,8 @@ Built for the Vibed Hackathon (Cards API track) using the Vibed Cards API.
 * **Live Demo (Sandbox Mode):** https://openpot-blush.vercel.app
 * **Repository:** https://github.com/h30h30/openpot
 
+![OpenPot public reconciliation ledger](./public/screenshot.png)
+
 ## 30-Second Judge Walkthrough (No Wallet Required)
 
 1. Open [https://openpot-blush.vercel.app](https://openpot-blush.vercel.app) in a standard browser (JavaScript enabled) and click **Try Sandbox Demo (No Wallet)**.

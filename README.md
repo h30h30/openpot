@@ -46,7 +46,7 @@ Built for the Vibed Hackathon (Cards API track) using the Vibed Cards API.
 * **Frontend & API:** Next.js (App Router), TypeScript, Tailwind CSS
 * **Database:** Supabase (PostgreSQL with Row Level Security enabled; server-side access via service role only)
 * **Payments & Virtual Cards:** Vibed Cards API (`vbd_test_` sandbox)
-* **Notifications:** Telegram Bot API (optional per-pot group alerts)
+* **Notifications:** Telegram Bot API via [@openpot_alerts_bot](https://t.me/openpot_alerts_bot) (optional per-pot group or DM alerts)
 
 ## Local Setup & Webhook Configuration
 

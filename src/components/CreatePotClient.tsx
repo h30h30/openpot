@@ -591,9 +591,27 @@ export function CreatePotClient() {
                     maxLength={64}
                     value={telegramChatId}
                     onChange={(e) => setTelegramChatId(e.target.value)}
+                    aria-describedby="telegram-chat-id-help"
                     placeholder="-1001234567890"
                     className="input-paper min-h-11 w-full rounded-md px-3.5 py-2 font-mono"
                   />
+                  <p
+                    id="telegram-chat-id-help"
+                    className="mt-2 text-[11.5px] leading-relaxed text-ink-secondary"
+                  >
+                    Add{" "}
+                    <a
+                      href="https://t.me/openpot_alerts_bot"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono font-semibold text-cobalt-text underline underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      @openpot_alerts_bot
+                    </a>{" "}
+                    to your Telegram group first (or send it{" "}
+                    <span className="font-mono text-ink">/start</span> for DMs)
+                    so alerts can be delivered.
+                  </p>
                 </div>
               )}
             </div>
